@@ -1,0 +1,28 @@
+# local/snippets/ham_jobs.custom
+#
+# INTENTIONALLY INERT -- DO NOT PUT ACTIVE mkqnximage LINES HERE.
+#
+# QNX 8.0 HAM has NO text configuration file.  There is no /etc/ham,
+# no ham.conf, and hamctrl has no "load config" / entity / condition /
+# action subcommands (verified in the locally installed SDP docs:
+#   .../com.qnx.doc.neutrino.utilities/topic/h/hamctrl.html
+#   .../com.qnx.doc.neutrino.utilities/topic/h/ham.html
+#   .../com.qnx.doc.ham/topic/hamover_HAMSTARTSTOP.html
+#   .../com.qnx.doc.ham/topic/examples_SIMPLE.html
+# ).  Managed jobs are created programmatically with libham
+# (ham_attach -> ham_condition -> ham_action_restart); see docs/HAM.md
+# for the complete recipe for sensor_srv and interlink_proxy.
+#
+# Build-mechanics note: mkqnximage copies every local/snippets/* file into
+# output/option_files/ but only concatenates files whose *basename before
+# the dot* is in its fixed group_list (data_files, system_files,
+# post_start, profile, ...).  "ham_jobs" is NOT in that list, so lines
+# placed in this file are copied but never included in a generated build
+# file.  To install a real file into the image, use a recognized group,
+# e.g. local/snippets/data_files.ham (new file) containing:
+#
+#   interlink/ham_jobs=local/misc_files/ham_jobs
+#
+# which would place the file at /data/interlink/ham_jobs on the target.
+# No such file is added here because no HAM config file exists and this
+# change deliberately does not alter the running demo or existing snippets.

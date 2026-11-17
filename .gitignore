@@ -1,0 +1,8 @@
+target/build/
+node_modules/
+dist/
+*.o
+*.jsonl
+vm/output/
+vm/local/misc_files/
+vm/local/ssh-ident

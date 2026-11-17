@@ -1,0 +1,7 @@
+# local/snippets/system_files.custom
+# Placeholder for local list of files to add to system partition
+
+# High Availability Manager (package com.qnx.qnx800.target.os_services.ham)
+bin/ham=usr/sbin/ham
+bin/hamctrl=usr/sbin/hamctrl
+lib/libham.so.2=usr/lib/libham.so.2
