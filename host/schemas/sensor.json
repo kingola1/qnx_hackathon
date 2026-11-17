@@ -1,0 +1,43 @@
+{
+  "name": "sensor_reading",
+  "size": 24,
+  "endianness": "little",
+  "description": "Fixed-size little-endian struct returned by /dev/sensor_real",
+  "fields": [
+    {
+      "name": "magic",
+      "offset": 0,
+      "type": "uint32",
+      "expectedHex": "534E5352",
+      "expectedLabel": "SNSR",
+      "description": "Magic bytes, ASCII SNSR in little-endian order"
+    },
+    {
+      "name": "seq",
+      "offset": 4,
+      "type": "uint32",
+      "description": "Reading sequence number"
+    },
+    {
+      "name": "ts_ns",
+      "offset": 8,
+      "type": "uint64",
+      "description": "CLOCK_MONOTONIC sample time in nanoseconds"
+    },
+    {
+      "name": "speed_mmps",
+      "offset": 16,
+      "type": "int32",
+      "min": 0,
+      "max": 70000,
+      "description": "Wheel speed in mm/s, valid range 0..70000"
+    },
+    {
+      "name": "status",
+      "offset": 20,
+      "type": "uint32",
+      "bits": [{ "name": "ok", "bit": 0, "value": 1 }],
+      "description": "Status flags; bit 0 means sensor OK"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "interlink-host",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interlink collector and web UI host stack",
+  "scripts": {
+    "build": "npm run build:collector && npm run build:web",
+    "build:collector": "tsc -p tsconfig.collector.json",
+    "build:web": "tsc --noEmit -p tsconfig.web.json && vite build",
+    "start": "node dist-collector/collector/main.js"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/ws": "^8.5.13",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}
