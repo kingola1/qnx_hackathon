@@ -129,6 +129,6 @@ vm/                  mkqnximage sources and run.sh for the QEMU target
 - `docs/HAM.md` — optional HAM-based recovery (API-driven in QNX 8.0).
 - `host/README.md` — collector APIs, environment variables, session files.
 
-All originally planned work is complete. Optional future polish: HAM auto-start
-at boot, a more elaborate replay scrubber, and screenshot capture in the demo
-folder.
+All originally planned work is complete, including the demo screenshots in
+`docs/screenshots/`. Optional future polish: HAM auto-start at boot and a more
+elaborate replay scrubber.

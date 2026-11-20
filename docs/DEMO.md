@@ -104,4 +104,5 @@ Save to `docs/screenshots/`:
 2. `ui-delay.png` — Chaos panel mid-`delay` with red latency cells.
 3. `ui-corrupt.png` — Messages row selected showing `deadbeef` in raw hex and
    decoded fields.
-4. `recovery.png` — supervisor/HAM log showing a kill/restart cycle.
+4. `ui-recovery.png` — UI showing a kill/restart cycle (the supervisor/HAM log
+   can also be captured from the target terminal).
