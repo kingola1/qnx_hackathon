@@ -4,8 +4,9 @@ A QNX 8.0 demo that puts a transparent `read()` proxy between a 10 ms control
 loop and a sensor resource manager, records every request, injects faults, and
 shows the result live in a browser.
 
-**Status (17 Nov 2026):** all must-have features are implemented and verified
-end-to-end. Stretch items (replay UI, contracts UI, codelab) remain.
+**Status (23 Nov 2026):** all features are implemented and verified end-to-end,
+including the replay UI, contracts UI and codelab. An end-to-end tutorial PDF is
+available at `docs/INTERLINK_TUTORIAL.pdf`.
 **Submission:** Tue 15 Dec 2026, 14:00 Eastern (20:00 CET).
 
 ## Architecture
@@ -127,6 +128,7 @@ vm/                  mkqnximage sources and run.sh for the QEMU target
 - `docs/CODELAB.md` — hands-on walkthrough of all eight labs.
 - `docs/DEMO.md` — 5-minute presentation runbook and fallbacks.
 - `docs/HAM.md` — optional HAM-based recovery (API-driven in QNX 8.0).
+- `docs/INTERLINK_TUTORIAL.pdf` — end-to-end tutorial: fresh boot to closing lines.
 - `host/README.md` — collector APIs, environment variables, session files.
 
 All originally planned work is complete, including the demo screenshots in
